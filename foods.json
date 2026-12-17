@@ -1,0 +1,342 @@
+[
+  {
+    "name": "White bread",
+    "rate": 265,
+    "unit": "g"
+  },
+  {
+    "name": "Wholemeal bread",
+    "rate": 235,
+    "unit": "g"
+  },
+  {
+    "name": "White bread slice",
+    "rate": 95,
+    "unit": "slice"
+  },
+  {
+    "name": "Wholemeal bread slice",
+    "rate": 90,
+    "unit": "slice"
+  },
+  {
+    "name": "Butter",
+    "rate": 740,
+    "unit": "g"
+  },
+  {
+    "name": "Butter teaspoon",
+    "rate": 37,
+    "unit": "tsp"
+  },
+  {
+    "name": "Semi-skimmed milk",
+    "rate": 47,
+    "unit": "ml"
+  },
+  {
+    "name": "Whole milk",
+    "rate": 64,
+    "unit": "ml"
+  },
+  {
+    "name": "Skimmed milk",
+    "rate": 35,
+    "unit": "ml"
+  },
+  {
+    "name": "Porridge oats dry",
+    "rate": 375,
+    "unit": "g"
+  },
+  {
+    "name": "Banana peeled",
+    "rate": 89,
+    "unit": "g"
+  },
+  {
+    "name": "Banana medium",
+    "rate": 105,
+    "unit": "item"
+  },
+  {
+    "name": "Apple",
+    "rate": 52,
+    "unit": "g"
+  },
+  {
+    "name": "Orange",
+    "rate": 47,
+    "unit": "g"
+  },
+  {
+    "name": "Egg medium",
+    "rate": 66,
+    "unit": "item"
+  },
+  {
+    "name": "Cheddar",
+    "rate": 416,
+    "unit": "g"
+  },
+  {
+    "name": "Baked beans",
+    "rate": 80,
+    "unit": "g"
+  },
+  {
+    "name": "Cooked white rice",
+    "rate": 130,
+    "unit": "g"
+  },
+  {
+    "name": "Cooked pasta",
+    "rate": 150,
+    "unit": "g"
+  },
+  {
+    "name": "Boiled potatoes",
+    "rate": 80,
+    "unit": "g"
+  },
+  {
+    "name": "Oven chips",
+    "rate": 170,
+    "unit": "g"
+  },
+  {
+    "name": "Roast chicken breast",
+    "rate": 165,
+    "unit": "g"
+  },
+  {
+    "name": "Cooked salmon",
+    "rate": 205,
+    "unit": "g"
+  },
+  {
+    "name": "Cooked lean beef mince",
+    "rate": 210,
+    "unit": "g"
+  },
+  {
+    "name": "Tuna in spring water drained",
+    "rate": 110,
+    "unit": "g"
+  },
+  {
+    "name": "Carrots",
+    "rate": 35,
+    "unit": "g"
+  },
+  {
+    "name": "Broccoli",
+    "rate": 35,
+    "unit": "g"
+  },
+  {
+    "name": "Garden peas",
+    "rate": 80,
+    "unit": "g"
+  },
+  {
+    "name": "Tomatoes",
+    "rate": 18,
+    "unit": "g"
+  },
+  {
+    "name": "Cucumber",
+    "rate": 15,
+    "unit": "g"
+  },
+  {
+    "name": "Plain yoghurt",
+    "rate": 65,
+    "unit": "g"
+  },
+  {
+    "name": "Greek yoghurt full fat",
+    "rate": 130,
+    "unit": "g"
+  },
+  {
+    "name": "Digestive biscuit",
+    "rate": 70,
+    "unit": "item"
+  },
+  {
+    "name": "Rich tea biscuit",
+    "rate": 38,
+    "unit": "item"
+  },
+  {
+    "name": "Milk chocolate",
+    "rate": 535,
+    "unit": "g"
+  },
+  {
+    "name": "Crisps",
+    "rate": 530,
+    "unit": "g"
+  },
+  {
+    "name": "Crisps small bag",
+    "rate": 135,
+    "unit": "portion"
+  },
+  {
+    "name": "Tea without milk or sugar",
+    "rate": 2,
+    "unit": "portion"
+  },
+  {
+    "name": "Black coffee",
+    "rate": 2,
+    "unit": "portion"
+  },
+  {
+    "name": "Sugar teaspoon",
+    "rate": 16,
+    "unit": "tsp"
+  },
+  {
+    "name": "Olive oil",
+    "rate": 884,
+    "unit": "g"
+  },
+  {
+    "name": "Olive oil teaspoon",
+    "rate": 40,
+    "unit": "tsp"
+  },
+  {
+    "name": "Mayonnaise",
+    "rate": 680,
+    "unit": "g"
+  },
+  {
+    "name": "Ketchup",
+    "rate": 110,
+    "unit": "g"
+  },
+  {
+    "name": "Orange juice",
+    "rate": 45,
+    "unit": "ml"
+  },
+  {
+    "name": "Cola regular",
+    "rate": 42,
+    "unit": "ml"
+  },
+  {
+    "name": "Cola diet",
+    "rate": 1,
+    "unit": "portion"
+  },
+  {
+    "name": "Bacon cooked",
+    "rate": 300,
+    "unit": "g"
+  },
+  {
+    "name": "Pork sausage cooked",
+    "rate": 290,
+    "unit": "g"
+  },
+  {
+    "name": "Fish fingers",
+    "rate": 210,
+    "unit": "g"
+  },
+  {
+    "name": "Hummus",
+    "rate": 240,
+    "unit": "g"
+  },
+  {
+    "name": "Peanut butter",
+    "rate": 600,
+    "unit": "g"
+  },
+  {
+    "name": "Strawberries",
+    "rate": 32,
+    "unit": "g"
+  },
+  {
+    "name": "Grapes",
+    "rate": 69,
+    "unit": "g"
+  },
+  {
+    "name": "Avocado",
+    "rate": 160,
+    "unit": "g"
+  },
+  {
+    "name": "Cottage cheese",
+    "rate": 100,
+    "unit": "g"
+  },
+  {
+    "name": "Cornflakes",
+    "rate": 375,
+    "unit": "g"
+  },
+  {
+    "name": "Weetabix-style wheat biscuit",
+    "rate": 68,
+    "unit": "item"
+  },
+  {
+    "name": "Crumpet",
+    "rate": 95,
+    "unit": "item"
+  },
+  {
+    "name": "English muffin",
+    "rate": 145,
+    "unit": "item"
+  },
+  {
+    "name": "Plain bagel",
+    "rate": 240,
+    "unit": "item"
+  },
+  {
+    "name": "Jacket potato plain",
+    "rate": 95,
+    "unit": "g"
+  },
+  {
+    "name": "Vegetable soup",
+    "rate": 45,
+    "unit": "g"
+  },
+  {
+    "name": "Tomato soup",
+    "rate": 55,
+    "unit": "g"
+  },
+  {
+    "name": "Chicken tikka masala ready meal",
+    "rate": 150,
+    "unit": "g"
+  },
+  {
+    "name": "Lasagne ready meal",
+    "rate": 150,
+    "unit": "g"
+  },
+  {
+    "name": "Margherita pizza",
+    "rate": 250,
+    "unit": "g"
+  },
+  {
+    "name": "Vanilla ice cream",
+    "rate": 200,
+    "unit": "g"
+  }
+]
