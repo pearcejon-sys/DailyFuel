@@ -8,3 +8,5 @@ Diary is stored locally in the browser; Safari and installed app storage may dif
 For offline updates, change the cache version in service-worker.js when publishing changes. HTTPS is required for service workers except localhost. Opening index.html directly is not a supported installation method.
 
 Version 1.1: progressive calorie dial colour; existing diary storage key unchanged. Close all app windows and reopen online to activate the updated offline cache.
+
+Version 1.2: visible version label, versioned assets and immediate service worker activation with network-first updates. Back up diary before updating.
